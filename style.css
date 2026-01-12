@@ -75,7 +75,7 @@ main .container {
 
 #mariaImg {
     width: 100%;
-    height: 500px;
+    height: 350px;
     background-image: url(img/—Pngtree—fortune\ teller\ vector_12147355.png);
     background-repeat: no-repeat;
     background-position: center top;
@@ -90,7 +90,7 @@ main .container {
     background-position: left top;
     background-size: contain;
     position: absolute;
-    left: 15%;
+    left: 25%;
     padding: 10px 20px;
     font-weight: bold;
 }
